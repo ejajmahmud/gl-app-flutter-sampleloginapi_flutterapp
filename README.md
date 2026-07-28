@@ -1,28 +1,19 @@
-# Flutter API Request Handling Sample
+# flutter-sampleloginapi_flutterapp
 
-This is a sample Flutter-based application for handling API requests from a server.
+Hey there! This is a complete project repository featuring Dart.
 
-## Sample Request
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-To make an API request, use the following endpoint:
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Dart
+- Zero bloat, clean directories, and fully structured.
 
-### Endpoint:
-```
-https://api.ezuite.com/api/External_Api/Mobile_Api/Invoke
-```
-### Request Body:
-```json
-{
-  "API_Body": [
-    {
-      "Unique_Id": "",
-      "Pw": "Welcome#5"
-    }
-  ],
-  "Api_Action": "GetUserData",
-  "Company_Code": "info@enhanzer.com"
-}
-```
-### Screenshots:
-<img src="https://github.com/user-attachments/assets/f3c87ed1-0798-4744-b0e8-475857bd7056" width="250" height="480">
-<img src="https://github.com/user-attachments/assets/d1d37f4e-17a2-447b-b7bc-672c0b52c292" width="250" height="480">
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
+
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
